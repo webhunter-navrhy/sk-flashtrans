@@ -150,3 +150,6 @@ ol.trasa-linka[role=list]{padding-left:2.2rem}
 .menu-panel{position:absolute;right:0;top:100%;background:#fff;border:2px solid var(--zelena);display:flex;flex-direction:column;min-width:12rem;z-index:30}
 .menu-panel a{padding:.9rem 1rem;min-height:44px;box-sizing:border-box;text-decoration:none;color:var(--text);font-weight:600;border-bottom:1px solid #ddd}
 }
+.pas.siroka img{object-position:70% 60%}
+.wrap a[href^="mailto:"],.wrap a[href^="tel:"]:not(.zavolat):not(.tlacidlo){display:inline-block;padding:10px 0;min-height:44px;box-sizing:border-box}
+@media(max-width:40rem){.logo{font-size:1.25rem;gap:.4rem}.logo img{height:34px}.hlavicka .wrap{gap:.5rem}.zavolat{padding:.7rem .8rem}}

@@ -1,17 +1,17 @@
 {
   "znamka": 7,
   "slabiny": [
-    "Vozový park (PC buňky 4–5, mobil buňky 5–7): neopraveno. Pod nadpisem a perexem jsou rovnou textové karty s rozměry, fotka aut klienta nad mřížkou pořád chybí. Mezi perex a karty dát širokou fotku vozidel (podklady/foto/foto-01.jpg nebo foto-02.jpg, banner1/2 z webu klienta), na PC přes celou šířku kontejneru s poměrem zhruba 16:7, na mobilu na plnou šířku.",
-    "Fotopás pod Dopravou (PC buňka 4, mobil buňka 5): neopraveno. Pořád je tam jediná fotka bublinkové fólie, takže druhá polovina stránky (Vozový park, Cenník, Ostatné služby, Povedali o nás) nemá skoro žádný obraz. Pás rozdělit na dvě fotky vedle sebe (obaly foto-03.jpg + auto foto-02.jpg), na mobilu pod sebou.",
-    "Hlavička na mobilu (všechny mobilní buňky): řádek je opravený, ale vedle loga je jen tlačítko Zavolať a ikona menu není vidět, takže na mobilu se nedá přejít na Cenník, Vozový park ani Kontakt. Vpravo od Zavolať doplnit hamburger (aspoň 44×44 px) s rozbalovacím menu. Zároveň zvětšit dotykovou plochu odkazů e-mail a telefon v Kontaktu na výšku aspoň 40 px (QA hlásí 19 px)."
+    "Fotopás pod Dopravou (PC buňka 4, mobil buňka 5) pořád není opravený. Pás je teď rozdělený na dvě poloviny, ale v obou je TÁŽ fotka bublinkové fólie. Na PC stojí vedle sebe, na mobilu pod sebou a vypadá to jako chyba. Pravou (na mobilu druhou) fotku vyměnit za auto foto-02.jpg (banner2) a vlevo nechat obaly foto-03.jpg, jak zněla minulá výtka.",
+    "Vozový park (PC buňky 4–5, mobil buňka 6) je opravený jen napůl. Mezi perex a karty přibyla široká fotka, ale je to tatáž fotka páru mezi krabicemi jako v sekci Sťahovanie (PC buňka 2, mobil buňka 3), ne auta klienta. Vyměnit ji za foto-01.jpg (banner1, dodávky) v poměru zhruba 16:7, alt „Vozidlá FLASHTRANS“, aby se žádná fotka na stránce neopakovala.",
+    "Mobil, Kontakt (buňka 11) a hlavička (všechny buňky): odkazy e-mail a telefon mají pořád jen 19 px na výšku (QA: 131×19 a 114×19). Dát jim display:inline-block, padding 10px 0 a min-height 44px. V hlavičce na 390 px se konec nápisu FLASHTRANS dotýká tlačítka Zavolať. Logo trochu zmenšit (max-width asi 150 px) nebo mezi logo a tlačítko dát mezeru aspoň 8 px."
   ],
   "zavazne": [],
   "silne": [
-    "Pobočky a linky na mobilu jsou opravené. Svislý seznam měst s tečkami uvnitř kontejneru, nic se neořezává a čára nepřetíná text.",
-    "Cenník je opravený. Řádky „Vozidlo + 2 pracovníci“ jsou na jednom řádku, zelená karta Nákladný voz 30 m³ už se nenatahuje a tabulky jsou přehledné na PC i na mobilu.",
-    "Brand drží: logo FLASHTRANS vlevo, zelená #01753a z loga se žlutým akcentem, hero s dodávkami a jasné CTA Nezávazná objednávka a telefon.",
-    "Obsah odpovídá webu klienta (služby, vozidla, ceník, recenze, kontakt s IČO) a na žádné šířce nic nepřetéká."
+    "Hamburger v mobilní hlavičce je doplněný a dobře viditelný. Navigace na Cenník, Vozový park a Kontakt na mobilu funguje.",
+    "Brand drží: zelená #01753a z loga, logo s autem vlevo, žlutý akcent sedí k oboru autodopravy, hero ukazuje skutečné dodávky klienta.",
+    "Trasa poboček Košice–Bratislava jako linka se zastávkami je konkrétní nápad z oboru. Ceník v kartách s tabulkami je přehledný a čitelný na PC i mobilu.",
+    "Na žádné šířce nic nepřetéká a recenze jsou převzaté z webu klienta."
   ],
-  "verdikt": "Závažná vada na mobilu (Pobočky) i Cenník jsou opravené, takže známka jde nahoru na 7. Web ale pořád nese málo obrazu: Vozový park nemá fotku aut a fotopás pod Dopravou je dál jen jedna fólie, proto opravit, ne odeslat.",
-  "_hash": "71d64dc15405e170d664997c2929146e6fea22b3"
+  "verdikt": "opravit – hamburger je opravený, ale obě fotkové výtky jsou splněné jen formálně: fotky se na stránce opakují (dvakrát fólie vedle sebe, dvakrát pár s krabicemi) a auta ve Vozovém parku chybí dál. Po výměně za foto-01 a foto-02 a zvětšení kontaktních odkazů je to na 8.",
+  "_hash": "137eff72f43e1b43b3dc6e3b26397ffd060ec0a8"
 }
