@@ -56,7 +56,7 @@
       {% for s in data.sluzby.doprava if s.p %}<article><h3>{{ s.n }}</h3><p>{{ s.p }}</p></article>{% endfor %}
     </div>
     <ul class="stitky svetle" role="list">{% for s in data.sluzby.doprava if not s.p %}<li>{{ s.n }}</li>{% endfor %}</ul>
-    <figure class="pas">{{ img('obaly.jpg', 'Sťahovacie škatule a baliaci materiál', sizes='100vw') }}</figure>
+    <div class="pas dva"><figure>{{ img('obaly.jpg', 'Sťahovacie škatule a baliaci materiál', sizes='(min-width:50rem) 50vw, 100vw') }}</figure><figure>{{ img('obaly2.jpg', 'Baliaci materiál a obaly na sťahovanie', sizes='(min-width:50rem) 50vw, 100vw') }}</figure></div>
   </div>
 </section>
 
@@ -64,6 +64,7 @@
   <div class="wrap">
     <h2>Vozový park</h2>
     <p class="perex">Máme k dispozícii vlastné vozidlá pre všetky druhy činností, ktoré poskytujeme.</p>
+    <figure class="pas siroka">{{ img('auto.jpg', 'Vozidlá Flashtrans', sizes='100vw') }}</figure>
     <div class="vozidla">
       {% for v in data.sluzby.vozidla %}
       <article class="vozidlo">

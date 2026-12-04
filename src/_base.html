@@ -29,6 +29,9 @@
       {% for n in site.nav %}<a href="{{ n.href if n.href.startswith(('#', 'http', 'tel:', 'mailto:')) else url(n.href) }}">{{ n.text }}</a> {% endfor %}
     </nav>
     <a class="zavolat" href="tel:+421903393221">Zavolať</a>
+    <details class="menu-mob"><summary aria-label="Menu"><span></span></summary>
+      <div class="menu-panel">{% for n in site.nav %}<a href="{{ n.href if n.href.startswith(('#', 'http', 'tel:', 'mailto:')) else url(n.href) }}">{{ n.text }}</a>{% endfor %}</div>
+    </details>
   </div>
 </header>
 <main id="obsah">

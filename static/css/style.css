@@ -134,3 +134,19 @@ ol.trasa-linka[role=list]{padding-left:2.2rem}
 .logo{font-size:1.5rem}
 .cennik th[scope=row]{white-space:normal}
 }
+.menu-mob{display:none}
+.pas.dva{display:grid;grid-template-columns:1fr 1fr;gap:.5rem}.pas.dva figure{margin:0}.pas.dva img{height:clamp(11rem,22vw,16rem)}
+.pas.siroka{margin:1.5rem 0}.pas.siroka img{aspect-ratio:16/7;height:auto}
+#kontakt a[href^="tel:"],#kontakt a[href^="mailto:"]{display:inline-block;padding:.6rem 0;min-height:40px;box-sizing:border-box}
+@media(max-width:40rem){
+.pas.dva{grid-template-columns:1fr}
+.pas.siroka img{aspect-ratio:4/3}
+.hlavicka .wrap{position:relative}
+.menu-mob{display:block}
+.menu-mob summary{list-style:none;width:44px;height:44px;display:flex;align-items:center;justify-content:center;cursor:pointer;border:2px solid var(--zelena)}
+.menu-mob summary::-webkit-details-marker{display:none}
+.menu-mob summary span,.menu-mob summary span::before,.menu-mob summary span::after{content:"";display:block;width:22px;height:3px;background:var(--zelena);position:relative}
+.menu-mob summary span::before{position:absolute;top:-7px}.menu-mob summary span::after{position:absolute;top:7px}
+.menu-panel{position:absolute;right:0;top:100%;background:#fff;border:2px solid var(--zelena);display:flex;flex-direction:column;min-width:12rem;z-index:30}
+.menu-panel a{padding:.9rem 1rem;min-height:44px;box-sizing:border-box;text-decoration:none;color:var(--text);font-weight:600;border-bottom:1px solid #ddd}
+}
